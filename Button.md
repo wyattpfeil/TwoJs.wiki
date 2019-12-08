@@ -1,4 +1,4 @@
-A button is an object that is used for user input. Functions can be connected to button events, in order for the user to have control over an aspect on the page.
+A button is an object that is used for user input. Functions can be connected to button events in order for the user to have control over an aspect on the page.
 
  - [Creation](#creation)
  - [Properties](#properties)

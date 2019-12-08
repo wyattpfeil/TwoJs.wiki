@@ -1,12 +1,10 @@
-# Button
-
 A button is an object that is used for user input. Functions can be connected to button events, in order for the user to have control over an aspect on the page.
 
  - [Creation](#creation)
  - [Properties](#properties)
  - [Events](#events)
 
-## <a name="creation"></a> Creation
+# <a name="creation"></a> Creation
 To create a button, you must specify the desired width and height.
 
 **Constructor**
@@ -23,12 +21,12 @@ Sample 1 shows the creation of a button that has a height of 10% of the window a
 
 ***
 
-## <a name="properties"></a> Properties
+# <a name="properties"></a> Properties
  - [position](#position)
  - [size](#size)
  - [innerColor](#innerColor)
 ***
-### <a name="position"></a> position (Get/Set)
+## <a name="position"></a> position (Get/Set)
 
 **Returns the position of the button as a Vector2 value.**
 
@@ -44,7 +42,7 @@ Code Sample 2 prints the position of the button.
 
 ***
 
-### <a name="size"></a> size (Get/Set)
+## <a name="size"></a> size (Get/Set)
 
 **Returns the size of the button as a Vector2 value.**
 
@@ -60,7 +58,7 @@ Code Sample 2 prints the size of the button to the console.
 
 ***
 
-### <a name="innerColor"></a> innerColor (Get/Set)
+## <a name="innerColor"></a> innerColor (Get/Set)
 **Returns the color of the button as a Color3 value.**
 ```javascript
 Button.innerColor = Color3.fromRGB(255, 0, 0)
@@ -73,10 +71,10 @@ console.log(Button.innerColor)
 Code Sample 2 prints the color of the button to the console.
 
 ***
-## <a name="events"></a> Events
+# <a name="events"></a> Events
  - [onButtonClicked](#onButtonClicked)
 ***
-### <a name="onButtonClicked"></a> onButtonClicked
+## <a name="onButtonClicked"></a> onButtonClicked
 
 **Fires when the user clicks their mouse while it is over the button.**
 

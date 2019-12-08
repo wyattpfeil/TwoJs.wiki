@@ -15,7 +15,7 @@ To create a button, you must specify the desired width and height.
 var Button = new Button(0.1, 0.1)
 ```
 
-Sample 1 shows the creation of a button that has a height of 10% of the window and a width of 10% of the window.
+Code Sample 1 shows the creation of a button that has a height of 10% of the window and a width of 10% of the window.
 
 **NOTE: When created, the width and height is _NOT_ to be specified as a Vector2.**
 

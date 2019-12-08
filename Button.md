@@ -83,5 +83,5 @@ Button.onButtonClicked = function() {
     console.log("Button Clicked!")
 }
 ```
-Code Sample 1 prints "Button Clicked!" when the user clicks the button.
+Sample 1 prints "Button Clicked!" when the user clicks the button.
 ***
